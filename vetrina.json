@@ -1,0 +1,56 @@
+{
+  "id": "falco",
+  "nome": "FALCO",
+  "versione": "1.7.7",
+  "tag": "v1.7.7",
+  "pacchetto": "rp-falco",
+  "comando": "rp-falco",
+  "sottotitolo": "",
+  "a_cosa_serve": "**Forensic Analysis & Live Collection of OSINT** — breach assessment di indirizzi email, persone e domini aziendali.",
+  "punti": [
+    "🛡️ **Data breach e gravità:** XposedOrNot e catalogo Have I Been Pwned, senza chiavi: data, dati esposti, tipo di password, gravità a regole fisse e «Cosa fare»; log di infostealer, diffusione documentata, risultato parziale se una fonte non risponde.",
+    "🚦 **«In sintesi» per chi decide:** semaforo gravità × età del breach, quattro numeri, le tre azioni più urgenti e cosa non è emerso. Regole fisse, senza AI: stesso input, stesso colore.",
+    "🏢 **Audit di dominio da elenco:** tutte le caselle di un'azienda da un CSV, a ritmo automatico con ripresa; riepilogo per la direzione per colore e reparto, senza servizi associati alle persone.",
+    "📈 **Confronto e controlli periodici:** ogni nuova analisi si confronta con la precedente: breach nuovi, peggioramenti, andamento. Promemoria di controllo ogni 3, 6 o 12 mesi.",
+    "👣 **Footprint dalla mail:** su quali siti è registrata (holehe incluso), senza tentativi di accesso né recupero password. Esiti Certo / Probabile / Da verificare.",
+    "🗂️ **Archivio incarico:** mandato firmato e PEC copiati senza modifiche, impronte SHA-256 nel report, scadenza di conservazione con promemoria; nessuna cancellazione automatica.",
+    "🎯 **Risultati affidabili e AI riservata:** profili Certo / Probabile / Da verificare, ricerche web con i soli risultati pertinenti, siti che rispondono sempre «trovato» scartati. All'AI solo dati aggregati.",
+    "🧰 **Strumenti:** controllo personale delle password (k-anonymity), parametri esportabili, test automatici offline. Nella Red Penguin OSINT Suite: chiavi API gestite con IGLOO, tema comune."
+  ],
+  "scheda_extra": [
+    "## Cosa serve\n\nDebian e derivate (LMDE, Ubuntu, Kali) oppure Windows 10/11; Python 3.9+. Nessuna chiave obbligatoria: senza chiavi\nfunzionano breach check, Gravatar, GitHub e WhatsMyName. Per l'analisi AI basta una chiave gratuita Gemini o Groq,\nda inserire in **IGLOO**. Su Windows il grafo delle relazioni richiede Graphviz, da installare a parte.",
+    "## Semaforo\n\nLa pagina «In sintesi» incrocia la **gravità** del breach (critico, alto, medio, basso) con la sua **età** (fino a 2\nanni, da 3 a 5, oltre 5): un breach grave e recente è rosso, uno vecchio con dati poco sensibili è verde. Se una fonte\nnon risponde il risultato è dichiarato parziale, mai verde.",
+    "## Installazione\n\n```bash\nsudo apt install ./rp-falco_<versione>-1_all.deb\nrp-falco                  # finestra, oppure la voce nel menu\nrp-falco -e mail@dominio.it --incarico MR-2026-001 --footprint     # riga di comando\n```\n\nIl pacchetto è autosufficiente: installa le dipendenze (Graphviz compreso), crea la voce di menu e le cartelle. Per\nWindows c'è il setup `FALCO-<versione>-setup.exe`.",
+    "## Uso lecito\n\nCaselle e domini di terzi solo con un incarico e un'autorizzazione scritta: FALCO li allega al rapporto. Nessun\ntentativo di accesso agli account, le password non vengono mai lette né conservate.\n\n---\nRed-Penguin · Antonio Mazzeo · IamRedPenguin@proton.me · licenza MIT (grafica riservata) · holehe GPL v3"
+  ],
+  "installazione": [
+    "sudo apt install ./{deb}"
+  ],
+  "collegamenti": [],
+  "categoria_menu": "Red Penguin OSINT Suite",
+  "file": [
+    {
+      "nome": "rp-falco_1.7.7-1_all.deb",
+      "sha256": "5d1b402cd8823105ab2292afc57b1bb5fe54bd4553d43dee07f07142a6856430"
+    },
+    {
+      "nome": "FALCO-1.7.7-setup.exe",
+      "sha256": "b4ca84d8f0b7676208716eb7f32f943e80c1b57d131cf1340e6ef79dd242a80c",
+      "windows": true
+    }
+  ],
+  "pdf": [
+    "FALCO_v1.7.7_Scheda.pdf",
+    "FALCO_v1.7.7_Manuale_Operativo.pdf",
+    "FALCO_Credits.pdf"
+  ],
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/FALCO",
+  "gruppo": "suite",
+  "aggiornato": "2026-12-03",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/FALCO/releases/download/v1.7.7/rp-falco_1.7.7-1_all.deb",
+  "setup": "https://github.com/Redpenguin67/FALCO/releases/download/v1.7.7/FALCO-1.7.7-setup.exe"
+}
